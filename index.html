@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Трассировщик</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="canvas" width="800" height="800"></canvas>
+
+<div id="controls">
+    <button id="lightLeft">Свет ←</button>
+    <button id="lightRight">Свет →</button>
+    <button id="lightUp">Свет ↑</button>
+    <button id="lightDown">Свет ↓</button>
+</div>
+<div id="controls">
+    <button id="increaseZ">Приблизить свет</button>
+    <button id="decreaseZ">Отдалить свет</button>
+</div>
+<div id="coords">
+    <div>Координаты источника света:</div>
+    <div class="label">
+        <p>X:</p>
+        <p id="getX" class="GetXYZ"></p>
+    </div>
+    <div class="label">
+        <p>Y:</p>
+        <p id="getY" class="GetXYZ"></p>
+    </div>
+    <div class="label">
+        <p>Z:</p>
+        <p id="getZ" class="GetXYZ"></p>
+    </div>
+</div>
+<button id="getCoord">Найти координаты источника света</button>
+<div>Координаты источника света:</div>
+<div id="controls">
+    <div>X:</div>
+    <input id="setX"></input>
+    <div>Y:</div>
+    <input id="setY"></input>
+    <div>Z:</div>
+    <input id="setZ"></input>
+</div>
+<button id="rerender">Перерендерить</button>
+<button id="save">Сохранить PNG</button>
+
+<script src="classes.js"></script>
+<script src="inputFuncs.js"></script>
+<script src="sceneFunc.js"></script>
+<script src="domFuncs.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
